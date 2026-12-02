@@ -152,6 +152,13 @@
   @media(max-width:760px){.fit-grid{grid-template-columns:1fr}}
 
   /* Preis */
+  .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px);max-width:900px;margin:0 auto 28px}
+  .price-opt{background:#fff;border-radius:22px;padding:30px 18px 26px;box-shadow:0 14px 40px rgba(11,19,75,.12);border:2px solid rgba(11,19,75,.08);display:flex;flex-direction:column;align-items:center;gap:2px}
+  .price-opt.main{border-color:var(--turq-bright);box-shadow:0 18px 48px rgba(58,64,168,.22)}
+  .po-label{font-size:var(--fs-tag);letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--turq-deep)}
+  .po-price{font-size:var(--fs-heading);font-weight:700;line-height:1.1;margin:6px 0 4px}
+  .po-sub{font-size:var(--fs-small);opacity:.8;line-height:1.4}
+  @media(max-width:760px){.price-grid{grid-template-columns:1fr;max-width:420px}}
   .price-card{position:relative;background:#fff;border-radius:24px;padding:clamp(30px,5vw,52px);max-width:640px;margin:0 auto;box-shadow:0 26px 64px rgba(11,19,75,.18);text-align:center}
   .price-card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;border-radius:24px 24px 0 0;background:linear-gradient(90deg,var(--turq-bright),var(--gold-soft))}
   .pill{display:inline-block;background:var(--tint);color:var(--turq-deep);font-weight:700;font-size:var(--fs-tag);letter-spacing:.1em;text-transform:uppercase;padding:7px 18px;border-radius:20px;margin-bottom:16px}
@@ -434,11 +441,13 @@
   <div class="wrap" style="text-align:center">
     <p class="eyebrow">Buchung</p>
     <h2 style="margin-bottom:30px">Start im Februar&nbsp;2027</h2>
+    <p class="pill">Nur 8&nbsp;Plätze</p>
+    <div class="price-grid">
+      <div class="price-opt main"><div class="po-label">Einmalzahlung</div><div class="po-price">2.777&nbsp;€</div><div class="po-sub">einmalig, Bestpreis</div></div>
+      <div class="price-opt"><div class="po-label">3 Raten</div><div class="po-price">927&nbsp;€</div><div class="po-sub">pro Monat, zusammen 2.781&nbsp;€</div></div>
+      <div class="price-opt"><div class="po-label">6 Raten</div><div class="po-price">467&nbsp;€</div><div class="po-sub">pro Monat, zusammen 2.802&nbsp;€</div></div>
+    </div>
     <div class="price-card">
-      <p class="pill">Nur 8&nbsp;Plätze</p>
-      <div class="price-tag">2.777&nbsp;€</div>
-      <p style="opacity:.75;margin:0 auto">einmalig</p>
-      <p class="price-rates">oder in Raten: 3 × 927 € · 6 × 467&nbsp;€</p>
       <ul>
         <li>Zeitraum: 6 Monate, Februar bis Juli&nbsp;2027</li>
         <li>2 Live-Calls pro Monat via Zoom, jeweils mittwochs um 19&nbsp;Uhr (Input + Integration), insgesamt 10 Calls à 120&nbsp;Minuten</li>
